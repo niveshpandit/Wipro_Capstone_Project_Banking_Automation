@@ -1,0 +1,30 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="CrossBrowserSuite" parallel="tests" thread-count="3">
+
+    <!-- Chrome session -->
+    <test name="ChromeFlow">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.LoanTest"/>
+            <class name="tests.OpenAccountTest"/>
+            <class name="tests.TransferFundsTest"/>
+            <class name="tests.EmiCalculatorTest"/>
+        </classes>
+    </test>
+
+    <!-- Firefox session -->
+    <test name="FirefoxFlow">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.LoanTest"/>
+            <class name="tests.OpenAccountTest"/>
+            <class name="tests.TransferFundsTest"/>
+            <class name="tests.EmiCalculatorTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ParabankSuite" parallel="false">
+
+    <!-- First browser session: Full user flow -->
+    <test name="MainFlow">
+    <parameter name = "browser"  value = "chrome"/>
+        <classes>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.LoanTest"/>
+            <class name="tests.OpenAccountTest"/>
+            <class name="tests.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <!-- Second browser session: EMI validation -->
+    <test name="EmiValidation">
+    <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.EmiCalculatorTest"/>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="14" passed="14" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-08T17:45:56 IST" name="ParabankSuite" finished-at="2025-09-08T17:46:28 IST" duration-ms="32353">
+    <groups>
+    </groups>
+    <test started-at="2025-09-08T17:45:56 IST" name="MainFlow" finished-at="2025-09-08T17:46:21 IST" duration-ms="24808">
+      <class name="tests.LoginTest">
+        <test-method signature="testLogin()[pri:2, instance:tests.LoginTest@158a8276]" started-at="2025-09-08T17:46:03 IST" name="testLogin" finished-at="2025-09-08T17:46:05 IST" duration-ms="2005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLogin -->
+      </class> <!-- tests.LoginTest -->
+      <class name="tests.TransferFundsTest">
+        <test-method signature="testFundTransfer()[pri:5, instance:tests.TransferFundsTest@5fbe4146]" started-at="2025-09-08T17:46:16 IST" name="testFundTransfer" finished-at="2025-09-08T17:46:21 IST" duration-ms="4176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFundTransfer -->
+      </class> <!-- tests.TransferFundsTest -->
+      <class name="tests.OpenAccountTest">
+        <test-method signature="testOpenNewSavingsAccount()[pri:4, instance:tests.OpenAccountTest@79d8407f]" started-at="2025-09-08T17:46:14 IST" name="testOpenNewSavingsAccount" finished-at="2025-09-08T17:46:16 IST" duration-ms="2227" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testOpenNewSavingsAccount -->
+      </class> <!-- tests.OpenAccountTest -->
+      <class name="tests.RegisterTest">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.RegisterTest@66d18979]" started-at="2025-09-08T17:45:56 IST" name="setUp" finished-at="2025-09-08T17:46:00 IST" duration-ms="3839" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testUserRegistration()[pri:1, instance:tests.RegisterTest@66d18979]" started-at="2025-09-08T17:46:00 IST" name="testUserRegistration" finished-at="2025-09-08T17:46:03 IST" duration-ms="3118" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testUserRegistration -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.RegisterTest@66d18979]" started-at="2025-09-08T17:46:21 IST" name="tearDown" finished-at="2025-09-08T17:46:21 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.RegisterTest -->
+      <class name="tests.LoanTest">
+        <test-method signature="testApplyForLoan(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:tests.LoanTest@3c3d9b6b]" started-at="2025-09-08T17:46:06 IST" name="testApplyForLoan" data-provider="loanData" finished-at="2025-09-08T17:46:07 IST" depends-on-methods="tests.LoginTest.testLogin" duration-ms="1739" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[500.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplyForLoan -->
+        <test-method signature="testApplyForLoan(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:tests.LoanTest@3c3d9b6b]" started-at="2025-09-08T17:46:07 IST" name="testApplyForLoan" data-provider="loanData" finished-at="2025-09-08T17:46:09 IST" depends-on-methods="tests.LoginTest.testLogin" duration-ms="1744" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[75000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[40000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3.5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[24.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplyForLoan -->
+        <test-method signature="testApplyForLoan(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:tests.LoanTest@3c3d9b6b]" started-at="2025-09-08T17:46:09 IST" name="testApplyForLoan" data-provider="loanData" finished-at="2025-09-08T17:46:11 IST" depends-on-methods="tests.LoginTest.testLogin" duration-ms="1674" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[36.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplyForLoan -->
+        <test-method signature="testApplyForLoan(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:tests.LoanTest@3c3d9b6b]" started-at="2025-09-08T17:46:11 IST" name="testApplyForLoan" data-provider="loanData" finished-at="2025-09-08T17:46:12 IST" depends-on-methods="tests.LoginTest.testLogin" duration-ms="1698" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplyForLoan -->
+        <test-method signature="testApplyForLoan(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:3, instance:tests.LoanTest@3c3d9b6b]" started-at="2025-09-08T17:46:12 IST" name="testApplyForLoan" data-provider="loanData" finished-at="2025-09-08T17:46:14 IST" depends-on-methods="tests.LoginTest.testLogin" duration-ms="1714" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[70000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[35000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[30.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testApplyForLoan -->
+      </class> <!-- tests.LoanTest -->
+    </test> <!-- MainFlow -->
+    <test started-at="2025-09-08T17:46:21 IST" name="EmiValidation" finished-at="2025-09-08T17:46:28 IST" duration-ms="7528">
+      <class name="tests.EmiCalculatorTest">
+        <test-method is-config="true" signature="setupExtent()[pri:0, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:45:56 IST" name="setupExtent" finished-at="2025-09-08T17:45:56 IST" duration-ms="160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupExtent -->
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:21 IST" name="setUp" finished-at="2025-09-08T17:46:24 IST" duration-ms="2702" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testEmiCalculationFor12Months(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:6, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:24 IST" name="testEmiCalculationFor12Months" data-provider="loanData" finished-at="2025-09-08T17:46:26 IST" duration-ms="2001" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[1000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[500.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmiCalculationFor12Months -->
+        <test-method signature="testEmiCalculationFor12Months(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:6, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:26 IST" name="testEmiCalculationFor12Months" data-provider="loanData" finished-at="2025-09-08T17:46:26 IST" duration-ms="658" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[75000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[40000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[3.5]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[24.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmiCalculationFor12Months -->
+        <test-method signature="testEmiCalculationFor12Months(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:6, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:26 IST" name="testEmiCalculationFor12Months" data-provider="loanData" finished-at="2025-09-08T17:46:27 IST" duration-ms="609" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[5000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[3000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[36.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmiCalculationFor12Months -->
+        <test-method signature="testEmiCalculationFor12Months(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:6, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:27 IST" name="testEmiCalculationFor12Months" data-provider="loanData" finished-at="2025-09-08T17:46:28 IST" duration-ms="686" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[2000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[2000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[2.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[12.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmiCalculationFor12Months -->
+        <test-method signature="testEmiCalculationFor12Months(java.lang.String,java.lang.String,java.lang.String,java.lang.String)[pri:6, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:28 IST" name="testEmiCalculationFor12Months" data-provider="loanData" finished-at="2025-09-08T17:46:28 IST" duration-ms="668" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[70000.0]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[35000.0]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[4.0]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[30.0]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmiCalculationFor12Months -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:28 IST" name="tearDown" finished-at="2025-09-08T17:46:28 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="flushReport()[pri:0, instance:tests.EmiCalculatorTest@740773a3]" started-at="2025-09-08T17:46:28 IST" name="flushReport" finished-at="2025-09-08T17:46:29 IST" duration-ms="336" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- flushReport -->
+      </class> <!-- tests.EmiCalculatorTest -->
+    </test> <!-- EmiValidation -->
+  </suite> <!-- ParabankSuite -->
+</testng-results>

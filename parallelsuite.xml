@@ -1,0 +1,24 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="ParabankSuite" parallel="tests" thread-count="2">
+
+    <!-- Main flow: sequential execution -->
+    <test name="MainFlow">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="tests.RegisterTest"/>
+            <class name="tests.LoginTest"/>
+            <class name="tests.LoanTest"/>
+            <class name="tests.OpenAccountTest"/>
+            <class name="tests.TransferFundsTest"/>
+        </classes>
+    </test>
+
+    <!-- EMI flow: runs in parallel -->
+    <test name="EmiFlow">
+        <parameter name="browser" value="firefox"/>
+        <classes>
+            <class name="tests.EmiCalculatorTest"/>
+        </classes>
+    </test>
+
+</suite>
